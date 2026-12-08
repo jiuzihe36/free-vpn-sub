@@ -1,32 +1,31 @@
 {
-  "updated_at": "2026-12-07T10:43:15+00:00",
+  "updated_at": "2026-12-08T12:34:35+00:00",
   "source_count": 10,
   "broken_sources": [
     "https://raw.githubusercontent.com/ebrasha/free-v2ray-public-list/main/all_extracted_configs.txt",
     "https://raw.githubusercontent.com/vless-reality/vless-reality.github.io/main/.github/links/v2.txt"
   ],
-  "node_count": 5008,
+  "node_count": 4997,
   "counts": {
-    "all": 5008,
-    "vmess": 1884,
-    "vless": 214,
-    "trojan": 758,
-    "ss": 1977,
+    "all": 4997,
+    "vmess": 1905,
+    "vless": 230,
+    "trojan": 764,
+    "ss": 1959,
     "ssr": 58,
-    "hysteria2": 117,
-    "AU": 1,
-    "CA": 8,
-    "DE": 93,
-    "FR": 14,
-    "GB": 5,
-    "HK": 15,
-    "IN": 6,
-    "JP": 138,
-    "KR": 7,
-    "RU": 7,
-    "SG": 12,
-    "TW": 9,
-    "US": 1474,
+    "hysteria2": 81,
+    "CA": 7,
+    "DE": 88,
+    "FR": 7,
+    "GB": 3,
+    "HK": 24,
+    "IN": 7,
+    "JP": 143,
+    "KR": 8,
+    "RU": 4,
+    "SG": 25,
+    "TW": 4,
+    "US": 1482,
     "chatgpt": 0,
     "netflix": 0,
     "disney": 0,
@@ -34,24 +33,24 @@
     "tiktok": 0,
     "streaming": 0
   },
-  "last_probe_at": "2026-12-07T10:44:07+00:00",
+  "last_probe_at": "2026-12-08T12:35:27+00:00",
   "probe": {
-    "node_count": 5008,
-    "unique_hosts": 4392,
+    "node_count": 4997,
+    "unique_hosts": 4414,
     "counts": {
-      "fast": 1677,
-      "medium": 190,
-      "slow": 119,
-      "unreachable": 3022,
-      "keep": 1677,
-      "nekobox": 1347
+      "fast": 1682,
+      "medium": 175,
+      "slow": 113,
+      "unreachable": 3027,
+      "keep": 1682,
+      "nekobox": 1368
     },
-    "probe_seconds": 51.9
+    "probe_seconds": 52.0
   },
   "sanitized_at": "",
   "sanitize": {
-    "input_count": 1677,
-    "kept": 1367,
-    "dropped": 310
+    "input_count": 1682,
+    "kept": 1390,
+    "dropped": 292
   }
 }
