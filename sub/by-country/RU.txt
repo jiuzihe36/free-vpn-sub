@@ -2,4 +2,3 @@
 # Country: RU
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTozNlpDSGVhYlVTZktqZlFFdko0SERW@185.242.86.156:54170#github.com/freefq%20-%20%E4%BF%84%E7%BD%97%E6%96%AF%20%201
 vless://45e66283-51ea-4184-8104-bef27b73b989@92.243.66.216:443?security=reality&type=tcp&packetEncoding=xudp&sni=9a7c6ct.msk5.hopnode.icu&fp=chrome&flow=xtls-rprx-vision&sid=2c88f347d4db6b6c&pbk=lVM40OLZvRWajtVCTFyPY7fZpy0xtAO_w39kNS52Wj4&encryption=none#%F0%9F%87%B7%F0%9F%87%BA%20%E6%9C%BA%E5%9C%BA%E6%8E%A8%E8%8D%90%3Adafei.de%20%E4%BF%84%E7%BD%97%E6%96%AF%2003
-vless://8b068a65-22c3-47bc-9adf-177cb7b96b8d@ru-nltw1.wemakecode.ru:443?&security=tls&fp=firefox&sni=ru-nltw1.wemakecode.ru&type=xhttp#%F0%9F%87%B7%F0%9F%87%BA%20%E4%BF%84%E7%BD%97%E6%96%AF%20%7C%20RUS
