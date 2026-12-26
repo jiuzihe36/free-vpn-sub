@@ -2,3 +2,5 @@
 # Country: TW
 trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@zhilegelian444.bpca2026.top:443/?type=tcp&security=tls&sni=zhilegelian444.bpca2026.top#%E5%8F%B0%E6%B9%BE1%7C%40ripaojiedian
 trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@zhilegelian444.bpca2026.top:443?allowInsecure=1&sni=zhilegelian444.bpca2026.top#%E5%8F%B0%E6%B9%BE1%7C%40ripaojiedian
+vless://1e95ba10-cae4-4ecc-b8c9-f170fb71e401@130.94.36.68:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=www.ubuntu.com&fp=chrome&security=reality&pbk=G45q_rRSLtVkkIbM8Uvgrzd1P0-vctdMIXH_--H93hs&sid=5d8f27f6f68c50ed&packetEncoding=xudp#%E5%8F%B0%E6%B9%BE%7C%40ripaojiedian
+vless://8313ab67-115b-4256-8fd4-211af22466e0@104.192.82.94:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=www.17173.com&fp=chrome&security=reality&pbk=k-AA9X2MUfS1okFJce-5Cxv8FR3Jg0WwCpM8rs8Ul1M&sid=664f6c2dcbea3b3d&packetEncoding=xudp#%E5%8F%B0%E6%B9%BE2%7C%40ripaojiedian
